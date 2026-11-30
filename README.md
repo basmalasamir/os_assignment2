@@ -90,7 +90,11 @@ For example:
 ./output_program
 ./simple_program
 ```
+To compile and run all programs:
 
+```bash
+make run
+```
 To remove generated executable files:
 
 ```bash
@@ -98,7 +102,6 @@ make clean
 ```
 
 You can also modify the source files and rebuild the programs using the Makefile.
-
 
 ## 7. Known Issues
 
