@@ -15,7 +15,7 @@ The project includes the following exercises:
 - **Exercise 1:** Creating processes using `fork()`.
 - **Exercise 2:** Starting processes in the background using `&`.
 - **Exercise 3:** Finding and stopping processes using `ps` and `kill`.
-- **Exercise 4:** Pausing and resuming processes using `SIGSTOP` and `SIGCONT`.
+- **Exercise 4:** Pausing and resuming processes using `-STOP` and `-CONT`.
 - **Exercise 5:** Linking multiple C files using GCC.
 - **Exercise 6:** Inspecting shared libraries using `ldd`.
 
