@@ -1,0 +1,36 @@
+Assignment 2 :
+
+Exercise 1:
+fork creates a new process. It returns 0 in the child, a positive number in the parent, and -1 if it fails.
+
+Exercise 2:
+- The & operator creates a process in the background.
+- Jobs : list the running background
+
+Exercise 3:
+1.To get the process ID of the sleep we need to use grep sleep after listing the processes.
+2.To stop a process we use "kill <PID>" we get the PID from the previous command.
+3.To ensure that the process is no more exist we list again the process and search for the sleep process.
+
+Exercise 4:
+- To pause a process we use the command "kill -STOP <PID>"
+- To resume a process we use the command "kill -CONT <PID>"
+
+Exercise 5:
+- We write two seperate C files that depend on each other to understand the linker
+- To compile the two file we use the command line "gcc file1.c file2.c"
+and to forward the output we use "-o output_program". 
+This step compile and link the program.
+- To execute the program we use the command "./output_program"
+- After adding edits on file1 we have to write the execution commands again to show the new edits. 
+This explain why it prefers to use MakFile as it rebuild the program in more smooth way.
+
+Exercise 6:
+- We write a simple program and run it using the previous command.
+- To know the role of the loader we use the command "ldd" that list the libraries used in the simple program.
+
+The job of the Linker:
+It combines object code files and any required library code into one executable program.
+
+The job of the Loader:
+The loader job is to allocate memory for the program, load the executable file from secondary storage into memory, and load the library code.
