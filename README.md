@@ -35,7 +35,7 @@ sudo apt install gcc
 Clone the repository:
 
 ```bash
-git clone <[repository-link](https://github.com/basmalasamir/os_assignment2/)>
+git clone https://github.com/basmalasamir/os_assignment2/
 ```
 ## 5. Execution Environment
 
