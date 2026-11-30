@@ -1,7 +1,7 @@
 Assignment 2 :
 
 Exercise 1:
-fork creates a new process. It returns 0 in the child, a positive number in the parent, and -1 if it fails.
+Fork creates a new process. It returns 0 in the child, a positive number in the parent, and -1 if it fails.
 
 Exercise 2:
 - The & operator creates a process in the background.
@@ -34,3 +34,30 @@ It combines object code files and any required library code into one executable 
 
 The job of the Loader:
 The loader job is to allocate memory for the program, load the executable file from secondary storage into memory, and load the library code.
+
+- MakeFile Explanation:
+1. Variables
+RECIPEPREFIX = >: Changes the command prefix from a tab to >.
+CC = gcc: Defines GCC as the compiler.
+2. all
+all: process_creation output_program simple_program
+This target compiles all three programs.
+3. process_creation
+Compiles process_creation.c and creates an executable named process_creation.
+4. output_program
+Compiles file1.c and file2.c together and links them into one executable named output_program.
+5. simple_program
+Compiles simple_program.c and creates an executable named simple_program.
+6. run
+run: all
+First, it builds all programs, then runs them one by one. Finally, it uses ldd to display the shared libraries used by simple_program.
+7. clean
+Removes the generated executable files to keep the project directory clean.
+8. .PHONY
+Declares all, run, and clean as special targets, not actual files.
+
+- How to Use the Makefile
+make: Compiles all programs.
+make run: Compiles and runs all programs.
+make clean: Removes the generated executable files.
+
