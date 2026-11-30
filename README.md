@@ -57,6 +57,7 @@ Clone the repository:
 ```bash
 git clone https://github.com/basmalasamir/os_assignment2/
 ```
+Navigate to the project directory:
 ```bash
 cd os_assignment2
 ```
